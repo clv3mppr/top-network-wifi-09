@@ -1,0 +1,10 @@
+[
+  {
+    "network": "Сеть 1",
+    "auth": "WPA2-Personal",
+    "cipher": "CCMP",
+    "channel": "44",
+    "band": "5 GHz",
+    "radio": "802.11ac"
+  }
+]
